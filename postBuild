@@ -1,3 +1,6 @@
+pip install jupyterlab_solarized_light_theme
+pip install jupyterlab_theme_solarized_dark
+
 conda install rtree
 conda install gdal
 conda install opencv
@@ -5,3 +8,4 @@ conda install -c anaconda cython
 pip install --upgrade setup tools
 pip install pygeoprocessing
 pip install rasterio
+
